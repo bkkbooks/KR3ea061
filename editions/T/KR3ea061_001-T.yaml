@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3ea061/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 難經本義
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea061.xml
+hash: sha256:63827563e66a5f972f1662b206d9d004c3c64839366dd387f5822025619068ae

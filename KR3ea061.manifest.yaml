@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR3ea061/v1
+canonical_location: https://kanripo.org/bkk/KR3ea061/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 難經本義
+  identifiers:
+    krp: KR3ea061
+  tags:
+    kr-categories: KR3ea
+    tls-dates: dat04310
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea061.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3ea061_001.yaml
+    hash: sha256:63827563e66a5f972f1662b206d9d004c3c64839366dd387f5822025619068ae
+table_of_contents: []
+hash: sha256:8de42f41bb611e475c52e47ab6b3b01eff66f20bff561008467a4fc73358c348
