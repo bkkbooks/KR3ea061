@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ea061/v1
 canonical_location: https://kanripo.org/bkk/KR3ea061/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 難經本義
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3ea061_001.yaml
     hash: sha256:63827563e66a5f972f1662b206d9d004c3c64839366dd387f5822025619068ae
 table_of_contents: []
-hash: sha256:8de42f41bb611e475c52e47ab6b3b01eff66f20bff561008467a4fc73358c348
+hash: sha256:abd7b348276e7be89fd8b6c698c67d51c22d2895d9f08ffad093b52cc6f9c404
